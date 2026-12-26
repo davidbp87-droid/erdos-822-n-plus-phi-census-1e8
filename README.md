@@ -1,5 +1,8 @@
 # Erdős Problem #822 — exact density census for n+phi(n) and variants to 10^8
 
+> **Correction / citation update (2026-12-26).** Definition correction (submission x6nhd3): 'max gap' here means the longest run of missing integers. Read every 'max gap' figure below with that definition. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Finite partial result only. Problem #822 asks whether {n+phi(n)} has
 positive lower density; proved by Gabdullin–Iudelevich–Luca (2024), who also
 treated n+tau(n) and n+omega(n); n+sigma(n) is the analogous question noted
